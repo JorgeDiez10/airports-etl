@@ -1,0 +1,21 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets: never commit credentials, tokens, or private keys
+.env
+.aws/
+*.pem
+
+# The full OurAirports download (only the small sample in data/ is committed)
+raw/
+
+# Pipeline results from your own runs (expected/ has the reference copy)
+output/

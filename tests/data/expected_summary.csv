@@ -1,0 +1,4 @@
+country_code,country,airports,large_airports,medium_airports,small_airports,with_scheduled_service,avg_elevation_m,max_elevation_m
+PA,Panama,4,1,1,2,2,34.1,41.1
+CR,Costa Rica,1,1,0,0,1,920.8,920.8
+NA,Namibia,1,1,0,0,1,1719.1,1719.1

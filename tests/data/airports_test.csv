@@ -1,0 +1,11 @@
+id,ident,type,name,elevation_ft,iso_country,scheduled_service
+1,MPTO,large_airport,Tocumen International Airport,135,PA,yes
+2,MPDA,medium_airport,Enrique Malek International Airport,89,PA,yes
+3,PA-0001,small_airport,Airstrip Without Elevation,,PA,no
+4,PA-0002,small_airport,Airstrip With Bad Elevation,unknown,PA,no
+5,PA-0003,closed,Closed Airport,50,PA,no
+6,MROC,large_airport,Juan Santamaria International Airport,3021,CR,yes
+6,MROC,large_airport,Juan Santamaria International Airport,3021,CR,yes
+7,CR-0001,heliport,Hospital Heliport,1200,CR,no
+8,XX-0001,small_airport,Airstrip Without Country,100,,no
+9,FYWH,large_airport,Hosea Kutako International Airport,5640,NA,yes
