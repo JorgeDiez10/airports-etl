@@ -1,0 +1,10 @@
+{
+  "airports_read": 577,
+  "airports_filtered_out": 85,
+  "airports_rejected": 0,
+  "airports_used": 492,
+  "summary_rows_written": 7,
+  "output_file": "output/airport_summary.csv",
+  "mongodb_documents_written": 0,
+  "elapsed_seconds": 0.38
+}
