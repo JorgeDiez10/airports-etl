@@ -1,0 +1,26 @@
+Name:      ghcr.io/jorgediez10/airports-etl:1.0.0
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:f71186eb06c66bb5f278825dbf44d8456f4b447b1dfbd0714f63cda9cefddf90
+           
+Manifests: 
+  Name:        ghcr.io/jorgediez10/airports-etl:1.0.0@sha256:9ab6a29f92161981fd9d62acb03e67b07c4cf0b648b86c1d3bf7a995ac0bb9c8
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+               
+  Name:        ghcr.io/jorgediez10/airports-etl:1.0.0@sha256:6a8bb092f1fdeb4da9cde28934d63575a7c2c9db47642e3f73c2637c12b8ead1
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm64
+               
+  Name:        ghcr.io/jorgediez10/airports-etl:1.0.0@sha256:1550dbe6006d26c74a5990bb6394871d89b1962c438b08ee5b619b772ec81d57
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.digest: sha256:9ab6a29f92161981fd9d62acb03e67b07c4cf0b648b86c1d3bf7a995ac0bb9c8
+    vnd.docker.reference.type:   attestation-manifest
+               
+  Name:        ghcr.io/jorgediez10/airports-etl:1.0.0@sha256:d50a648a0447d829a2a9e0fb68649b7a1e54a78347a42446d4fa0fd36822c84c
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.type:   attestation-manifest
+    vnd.docker.reference.digest: sha256:6a8bb092f1fdeb4da9cde28934d63575a7c2c9db47642e3f73c2637c12b8ead1
