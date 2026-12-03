@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "ETL pipeline that summarizes Central American airports from OurAirports data"
 readme = "README.md"
 authors = [
-    { name = "Jorge Diez", email = "your git email" }
+    { name = "Jorge Diez", email = "wpe5kr@virginia.edu" }
 ]
 requires-python = ">=3.13"
 dependencies = [
